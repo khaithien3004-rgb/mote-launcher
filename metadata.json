@@ -1,0 +1,6 @@
+{
+  "name": "C4 Học Tập",
+  "description": "Ứng dụng hẹn giờ học tập phong cách bom C4 — cắt đúng dây để nghỉ giải lao, cắt nhầm học thêm 10 phút.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
